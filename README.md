@@ -34,8 +34,8 @@
 
 | 项目 | 用途 | 演示 |
 | --- | --- | --- |
-| [BriefCheck](https://github.com/fuyoupeng2007/briefcheck) | 将客户需求整理为有来源的可编辑验收清单 | [试用](https://fuyoupeng2007.github.io/hackathon-lab-2026/projects/briefcheck/) |
-| [AccessProof](https://github.com/fuyoupeng2007/accessproof) | HTML 无障碍源码预检、证据与人工复核记录 | [试用](https://fuyoupeng2007.github.io/hackathon-lab-2026/projects/accessproof/) |
+| [BriefCheck](https://github.com/fuyoupeng2007/hackathon-lab-2026/tree/main/projects/briefcheck) | 将客户需求整理为有来源的可编辑验收清单 | [试用](https://fuyoupeng2007.github.io/hackathon-lab-2026/projects/briefcheck/) |
+| [AccessProof](https://github.com/fuyoupeng2007/hackathon-lab-2026/tree/main/projects/accessproof) | HTML 无障碍源码预检、证据与人工复核记录 | [试用](https://fuyoupeng2007.github.io/hackathon-lab-2026/projects/accessproof/) |
 
 ## 作品集
 
